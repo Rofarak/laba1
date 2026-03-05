@@ -1,0 +1,10 @@
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\bin\Debug\DocumentCore.dll
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\bin\Debug\DocumentCore.pdb
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\bin\Debug\Microsoft.Analytics.Types.dll
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\obj\Debug\DocumentCore.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\obj\Debug\DocumentCore.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\obj\Debug\Document.157580F7.Up2Date
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\obj\Debug\DocumentCore.dll
+C:\Users\Student\source\repos\DocumentCore\DocumentCore\obj\Debug\DocumentCore.pdb

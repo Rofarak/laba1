@@ -1,0 +1,14 @@
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\bin\Debug\DocumentApp.exe.config
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\bin\Debug\DocumentApp.exe
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\bin\Debug\DocumentApp.pdb
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\bin\Debug\DocumentCore.dll
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\bin\Debug\DocumentCore.pdb
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.Form1.resources
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.Properties.Resources.resources
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\Document.BE8F9077.Up2Date
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.exe
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.pdb
+C:\Users\Student\source\repos\DocumentCore\DocumentApp\obj\Debug\DocumentApp.exe.config
