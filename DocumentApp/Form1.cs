@@ -76,6 +76,24 @@ namespace DocumentApp
             this.btnBuild.Text = "Собрать отчет";
             this.btnBuild.UseVisualStyleBackColor = true;
             this.btnBuild.Click += new System.EventHandler(this.btnBuild_Click);
+            //
+            // btnAddList
+            //
+            var btnAddList = new Button();
+            btnAddList.Text = "Добавить Список";
+            btnAddList.Location = new Point(10, 188);
+            btnAddList.Size = new Size(153, 38);
+            btnAddList.Click += BtnAddList_Click;
+            this.Controls.Add(btnAddList);
+            //
+            // btnAddTable
+            //
+            var btnAddTable = new Button();
+            btnAddTable.Text = "Добавить Таблица";
+            btnAddTable.Location = new Point(10, 232);
+            btnAddTable.Size = new Size(153, 38);
+            btnAddTable.Click += BtnAddTable_Click;
+            this.Controls.Add(btnAddTable);
             // 
             // listBlocks
             // 
@@ -84,6 +102,7 @@ namespace DocumentApp
             this.listBlocks.Name = "listBlocks";
             this.listBlocks.Size = new System.Drawing.Size(239, 264);
             this.listBlocks.TabIndex = 4;
+            this.listBlocks.SelectedIndexChanged += new System.EventHandler(this.listBlocks_SelectedIndexChanged);
             // 
             // txtResult
             // 
@@ -103,26 +122,38 @@ namespace DocumentApp
             this.Controls.Add(this.btnAddText);
             this.Controls.Add(this.btnAddHeader);
             this.Name = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
 
         }
 
         private void btnAddHeader_Click(object sender, EventArgs e)
         {
-            // Используем IBlock, чтобы не было ошибки преобразования CS0266
-            IBlock block = new HeaderBlock();
-            block.SetContent("Новый заголовок");
-            _builder.AddBlock(block);
-            UpdateList();
+            using (var dialog = new InputDialog("Введите текст заголовка:"))
+            {
+                if (dialog.ShowDialog() == DialogResult.OK)
+                {
+                    IBlock block = new HeaderBlock();
+                    block.SetContent(dialog.UserInput);
+                    _builder.AddBlock(block);
+                    UpdateList();
+                }
+            }
         }
 
         // Кнопка добавления текста
         private void btnAddText_Click(object sender, EventArgs e)
         {
-            IBlock block = new TextBlock();
-            block.SetContent("Обычный текст документа.");
-            _builder.AddBlock(block);
-            UpdateList();
+            using (var dialog = new InputDialog("Введите текст:"))
+            {
+                if (dialog.ShowDialog() == DialogResult.OK)
+                {
+                    IBlock block = new TextBlock();
+                    block.SetContent(dialog.UserInput);
+                    _builder.AddBlock(block);
+                    UpdateList();
+                }
+            }
         }
 
         // Кнопка удаления
@@ -148,6 +179,45 @@ namespace DocumentApp
             foreach (var block in _builder.GetBlocks())
             {
                 listBlocks.Items.Add(block.GetName());
+            }
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void listBlocks_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+
+        }
+
+        private void BtnAddList_Click(object sender, EventArgs e)
+        {
+            using (var dialog = new InputDialog("Введите элементы списка (каждый с новой строки):"))
+            {
+                if (dialog.ShowDialog() == DialogResult.OK)
+                {
+                    IBlock block = new ListBlock();
+                    block.SetContent(dialog.UserInput);
+                    _builder.AddBlock(block);
+                    UpdateList();
+                }
+            }
+        }
+
+        private void BtnAddTable_Click(object sender, EventArgs e)
+        {
+            using (var dialog = new InputDialog("Введите таблицу (ячейки через |, строки с новой строки):\nПример: Ячейка1|Ячейка2\nЯчейка3|Ячейка4"))
+            {
+                if (dialog.ShowDialog() == DialogResult.OK)
+                {
+                    IBlock block = new TableBlock();
+                    block.SetContent(dialog.UserInput);
+                    _builder.AddBlock(block);
+                    UpdateList();
+                }
             }
         }
     }

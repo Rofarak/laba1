@@ -12,7 +12,13 @@ namespace DocumentCore
 
         public string GetName()
         {
-            return "Текст";
+            string preview = string.IsNullOrEmpty(_content) ? "Текст" : _content;
+
+            // Если текст длинный, показываем только начало
+            if (preview.Length > 30)
+                preview = preview.Substring(0, 30) + "...";
+
+            return preview;
         }
 
         public void SetContent(string content)

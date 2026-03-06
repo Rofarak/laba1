@@ -12,7 +12,7 @@ namespace DocumentCore
 
         public string GetName()
         {
-            return "Заголовок";
+            return string.IsNullOrEmpty(_content) ? "Заголовок" : $"Заголовок: {_content}";
         }
 
         public void SetContent(string content)
